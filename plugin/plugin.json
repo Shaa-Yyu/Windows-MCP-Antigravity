@@ -1,0 +1,14 @@
+{
+  "name": "windows-mcp",
+  "displayName": "Windows-MCP (Antigravity)",
+  "version": "0.8.5",
+  "description": "Windows desktop GUI automation, fast screenshots, UI Automation trees, window control, clipboard, processes, notifications, and registry tools optimized for Antigravity.",
+  "homepage": "https://github.com/Shaa-Yyu/Windows-MCP-Antigravity",
+  "repository": "https://github.com/Shaa-Yyu/Windows-MCP-Antigravity",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Take a screenshot of my desktop and summarize the currently open windows",
+    "List all connected monitors with their resolution and DPI scaling",
+    "Inspect the active window's interactive UI elements using Snapshot"
+  ]
+}

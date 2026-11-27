@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windows-mcp-antigravity"
+version = "0.8.5"
+description = "Antigravity-optimized Windows-MCP server & native plugin for Windows desktop automation."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+authors = [
+  { name = "Jeomon George (Upstream Windows-MCP)", email = "jeogeoalukka@gmail.com" },
+]
+keywords = ["windows", "mcp", "antigravity", "desktop-automation", "uia", "ai-agent"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows :: Windows 10",
+  "Operating System :: Microsoft :: Windows :: Windows 11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Desktop Environment",
+]
+dependencies = [
+  "click>=8.2.1",
+  "comtypes>=1.4.15",
+  "dxcam>=0.3.0",
+  "fastmcp>=3.0",
+  "fuzzywuzzy>=0.18.0",
+  "markdownify>=1.1.0",
+  "pillow>=11.2.1",
+  "platformdirs>=4.3.8",
+  "posthog>=7.4.0",
+  "psutil>=7.0.0",
+  "pygments>=2.20.0",
+  "python-levenshtein>=0.27.1",
+  "pywin32>=311",
+  "requests>=2.33.0",
+  "tabulate>=0.9.0",
+  "thefuzz>=0.22.1",
+  "uuid7>=0.1.0",
+]
+
+[project.optional-dependencies]
+mss = ["mss>=9.0.0"]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.24.0",
+  "ruff>=0.9.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Shaa-Yyu/Windows-MCP-Antigravity"
+Repository = "https://github.com/Shaa-Yyu/Windows-MCP-Antigravity"
+Issues = "https://github.com/Shaa-Yyu/Windows-MCP-Antigravity/issues"
+
+[project.scripts]
+windows-mcp = "windows_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

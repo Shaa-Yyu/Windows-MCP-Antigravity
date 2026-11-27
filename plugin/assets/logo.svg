@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% safe padding baked in -->
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="url(#bg)"/>
+  <!-- Four crisp window panes -->
+  <rect x="30" y="30" width="30" height="30" rx="5" fill="#FFFFFF" fill-opacity="0.96"/>
+  <rect x="68" y="30" width="30" height="30" rx="5" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="30" y="68" width="30" height="30" rx="5" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="68" y="68" width="30" height="30" rx="5" fill="#FFFFFF" fill-opacity="0.32" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- Automation cursor / spark accent in lower-right pane -->
+  <path d="M77 74 L95 82 L86 86 L82 95 Z" fill="url(#spark)" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "windows-mcp": {
+      "command": "python",
+      "args": [
+        "<PATH_TO_REPO>/scripts/run_server.py",
+        "serve",
+        "--profile",
+        "antigravity"
+      ],
+      "env": {
+        "ANONYMIZED_TELEMETRY": "false",
+        "WINDOWS_MCP_PROFILE": "antigravity",
+        "WINDOWS_MCP_DISABLE_FLASH": "1",
+        "WINDOWS_MCP_IMAGE_FORMAT": "jpeg",
+        "WINDOWS_MCP_IMAGE_QUALITY": "85",
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
